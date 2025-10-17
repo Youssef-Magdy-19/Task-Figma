@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa+Ink&display=swap');
+@import "tailwindcss";
+
+.arif-text {
+  font-family: 'Aref Ruqaa Ink', serif;
+  font-size: 16px;
+  line-height: 30px;
+  letter-spacing: 0;
+}
+
+.Tajawal{
+  font-family: 'Tajawal', sans-serif;
+}
+
+.title{
+  letter-spacing: -3.5px;
+}
+
